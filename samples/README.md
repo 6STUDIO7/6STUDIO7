@@ -1,11 +1,11 @@
-# Command Center V2.0 — public visual sample
+# Command Center V2.0 Windows Dashboard preview
 
-Current interface sample · October17,2026. All project, Commander and staff information is fictional. This is a read-only image; the pictured controls are illustrative.
+December 7, 2026. This visual sample shows the current Windows desktop prototype with the Dashboard open. The four project cards and their data are fictional.
 
-![6STUDIO7 Command Center — current interface with fictional demonstration data](command-center-current.png)
+![Command Center V2.0 Windows desktop Dashboard with four fictional project cards and XO first in the desktop toolbar](command-center-current.png)
 
-Five persistent views organize the interface: Command, Projects, Staff, Review and XO. The image shows the calm Command overview.
+The Dashboard shows milestone progress, work in progress, items under review, and blocked work. Each project card offers Details and Discuss with XO. The Windows desktop toolbar puts XO first.
 
-The working system and its files remain private. This public sample contains only this description and a demonstration image.
+The working system and its files remain private. Explore the separate interactive public demo on the [Command Center page](https://6studio7.com/command-center).
 
 [Back to 6STUDIO7](https://github.com/6STUDIO7)
